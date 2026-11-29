@@ -733,3 +733,10 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .bar .logo-txt small { font-size: 13px; opacity: .8; }
 .logo-txt small i { font-size: .9em; margin-right: .15em; }
 .bar .logo-txt small { font-size: 15px; opacity: 1; color: var(--accent-text); }
+
+/* Story cover opens full photo */
+.cs-hero[data-full] { cursor: zoom-in; }
+.cs-hero .zoom { justify-self: start; font-size: 13px; letter-spacing: .08em; padding: 6px 14px; border: 1px solid currentColor; border-radius: 999px; opacity: .85; transition: opacity .3s; }
+.cs-hero[data-full]:hover .zoom { opacity: 1; }
+.cs-hero[data-full] a, .cs-hero[data-full] button { cursor: pointer; }
+.lb-slide { min-height: 0; overflow: hidden; } .lb-slide img { width: auto; height: auto; max-height: calc(100dvh - 112px); }
