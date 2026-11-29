@@ -60,13 +60,20 @@ export const jobs: Job[] = portfolio.jobs
     if (!photos.length) throw new Error(`No photos for job ${j.id}. Run: npm run photos -- <folder>`);
     return { ...j, photos, coverImg: photos[Math.min(Math.max((j.cover ?? 1) - 1, 0), photos.length - 1)] };
   })
-  .sort((a, b) => b.date.localeCompare(a.date));
+  // Order: 3 featured, then High-End by rank, then the rest newest first; undated last.
+  .sort((a, b) => {
+    const g = (j: typeof a) => (j.featured ? 0 : j.rank ? 1 : 2);
+    if (g(a) !== g(b)) return g(a) - g(b);
+    if (g(a) === 0) return (a.featured ?? 0) - (b.featured ?? 0);
+    if (g(a) === 1) return (a.rank ?? 0) - (b.rank ?? 0);
+    return (b.date ?? "").localeCompare(a.date ?? "");
+  });
 
 export const featured = jobs.filter((j) => j.featured).sort((a, b) => (a.featured ?? 0) - (b.featured ?? 0));
 
 /** Everything about a job that is shown as text, in one language. */
 export function view(j: Job, lang: Lang) {
-  const [y, m] = j.date.split("-").map(Number);
+  const [y, m] = (j.date ?? "").split("-").map(Number);
   const housing = term(j.housing, lang);
   const province = term(j.province, lang);
   const area = lang === "en" ? `${housing}, ${province}` : `${housing} ${province}`;
@@ -77,7 +84,7 @@ export function view(j: Job, lang: Lang) {
     area,
     housing,
     province,
-    dateText: `${(ui as any)[lang].months[m - 1]} ${lang === "th" ? y + 543 : y}`,
+    dateText: j.date ? `${(ui as any)[lang].months[m - 1]} ${lang === "th" ? y + 543 : y}` : "",
     jobTypes: j.jobTypes.map((x) => term(x, lang)),
     curtainTypes: j.curtainTypes.map((x) => term(x, lang)),
     level: term(j.level, lang),

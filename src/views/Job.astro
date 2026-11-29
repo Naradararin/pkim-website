@@ -42,7 +42,7 @@ for (let i = 0; i < rest.length; i += 3) chapters.push(rest.slice(i, i + 3));
       <div class="wrap inner">
         <span class="eyebrow">{j.level === "High-End" ? "High-End · " : ""}{v.jobTypes.join(" · ")}</span>
         <h1>{v.title}</h1>
-        <div class="m"><span>{v.dateText}</span>{v.subtitle && <span>{v.subtitle}</span>}<span>{j.photos.length} {t(lang, "works.photos")}</span></div>
+        <div class="m">{v.dateText && <span>{v.dateText}</span>}{v.subtitle && <span>{v.subtitle}</span>}<span>{j.photos.length} {t(lang, "works.photos")}</span></div>
         <span class="zoom">⤢ {t(lang, "job.viewFull")}</span>
       </div>
     </section>
@@ -50,7 +50,7 @@ for (let i = 0; i < rest.length; i += 3) chapters.push(rest.slice(i, i + 3));
     <div class="wrap cs-body">
       <aside class="cs-side">
         <dl class="facts">
-          <dt>{t(lang, "job.date")}</dt><dd>{v.dateText}</dd>
+          {v.dateText && <><dt>{t(lang, "job.date")}</dt><dd>{v.dateText}</dd></>}
           {j.place && <><dt>{t(lang, "job.place")}</dt><dd>{j.place}</dd></>}
           <dt>{t(lang, "job.housing")}</dt><dd>{v.housing}</dd>
           <dt>{t(lang, "job.province")}</dt><dd>{v.province}</dd>

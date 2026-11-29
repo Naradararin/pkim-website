@@ -9,6 +9,6 @@ const v = view(j, lang);
   {j.level === "High-End" && <span class="lv">HIGH-END</span>}
   <div class="cap">
     <h3>{v.title}</h3>
-    <div class="m"><span>{v.dateText}</span><span>{v.subtitle || v.province}</span><span>{[...v.jobTypes, ...v.curtainTypes].join(" · ")}</span></div>
+    <div class="m">{v.dateText && <span>{v.dateText}</span>}<span>{v.subtitle || v.province}</span><span>{[...v.jobTypes, ...v.curtainTypes].join(" · ")}</span></div>
   </div>
 </a>
