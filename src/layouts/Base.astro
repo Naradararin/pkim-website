@@ -1,9 +1,9 @@
 ---
 import "../styles/global.css";
-import { brandName, url, type Lang } from "../lib/data";
+import { fullName, url, type Lang } from "../lib/data";
 const { title, description = "", lang = "th", alt = "/" } = Astro.props as { title?: string; description?: string; lang?: Lang; alt?: string };
 // `alt` is this page's path without the language prefix, e.g. "/portfolio/".
-const name = brandName(lang);
+const name = fullName(lang);
 const other: Lang = lang === "th" ? "en" : "th";
 const otherHref = url(alt, other);
 ---

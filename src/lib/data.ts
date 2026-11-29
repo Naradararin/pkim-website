@@ -87,5 +87,6 @@ export function view(j: Job, lang: Lang) {
 }
 
 export const brandName = (lang: Lang) => L(site.business.name, lang);
+export const fullName = (lang: Lang) => `${site.business.brand} by ${L(site.business.name, lang)}`;
 export const lineHref = (lang: Lang) => site.contact.lineUrl || url("/#contact", lang);
 export const telHref = (p: string) => `tel:${p.replace(/[^\d+]/g, "")}`;

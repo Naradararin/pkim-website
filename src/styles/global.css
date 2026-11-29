@@ -720,3 +720,16 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .w-hero2 h1 { animation: breathe 9s ease-in-out infinite alternate; }
 @keyframes breathe { from { letter-spacing: .05em; } to { letter-spacing: .09em; } }
 @media (prefers-reduced-motion: reduce) { .w-hero2 .c .fl, .w-hero2 h1 { animation: none; } .w-hero2 .c .fl img:not(.on) { display: none; } }
+
+/* Logo text: brand + "by" shop name */
+.logo-txt { display: inline-grid; line-height: 1.15; }
+.logo-txt b { font-weight: 500; font-size: 1em; letter-spacing: .04em; }
+.logo-txt small { font-size: .72em; opacity: .75; letter-spacing: .02em; }
+.w-bar .brand .logo-txt { text-align: center; }
+.logo-txt b, .logo-txt small i { font-family: "Playfair Display", Georgia, serif; font-style: normal; }
+.logo-txt b { font-weight: 500; letter-spacing: .03em; }
+:root:lang(en) .logo-txt small { font-family: "Playfair Display", Georgia, serif; letter-spacing: .08em; }
+.bar .logo-txt b { font-size: 18px; }
+.bar .logo-txt small { font-size: 13px; opacity: .8; }
+.logo-txt small i { font-size: .9em; margin-right: .15em; }
+.bar .logo-txt small { font-size: 15px; opacity: 1; color: var(--accent-text); }
