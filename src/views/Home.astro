@@ -54,7 +54,7 @@ const lead = L(site.hero.lead, lang);
     </div>
     <section class="hero3" id="top" data-scrub>
       <div class="stage">
-        <div class="ph main"><Img src={photo(site.hero.photo)} alt="" sizes="100vw" loading="eager" /></div>
+        <div class="ph main"><Img src={photo(site.hero.photo)} alt="" sizes="100vw" widths={[960, 1600, 2400, 2800]} quality={90} loading="eager" /></div>
         {heroPics.concat(morePics).slice(0, 4).map((ref, i) => <div class={`ph f f${i + 1}`}><Img src={ref} alt="" sizes="(max-width: 760px) 34vw, 18vw" widths={[480]} loading="eager" /></div>)}
         <h2 class={`mega ${lang}`} aria-hidden="true">{megaChars.map((ch, i) => <span style={`--i:${i}`}>{ch === " " ? "\u00a0" : ch}</span>)}</h2>
         <span class="hand">Curtain &amp; Blinds</span>
