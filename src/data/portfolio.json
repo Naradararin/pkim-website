@@ -1,5 +1,5 @@
 {
-  "_readme": "ข้อมูลผลงาน (แหล่งข้อมูล: planning/portfolio-kaesiness.xlsx). id = ชื่อในลิงก์, folder = โฟลเดอร์รูปต้นฉบับ, place = ชื่อสถานที่ (null = แสดงเป็น 'ประเภทบ้าน จังหวัด'), cover = รูปปกลำดับที่, featured = 1-3 งานเด่นหน้าแรก, summary/story = { th, en } ข้อความเล่าเรื่อง (null = ยังไม่มี). คำแปลประเภทงาน/จังหวัด/ประเภทบ้าน อยู่ใน src/i18n/ui.json",
+  "_readme": "ข้อมูลผลงาน (แหล่งข้อมูล: planning/portfolio-kaesiness.xlsx). id = ชื่อในลิงก์, folder = โฟลเดอร์รูปต้นฉบับ, place = ชื่อสถานที่ (null = แสดงเป็น 'ประเภทบ้าน จังหวัด'), cover = รูปปกลำดับที่, featured = 1-3 งานเด่นหน้าแรก, summary/story = { th, en } ข้อความเล่าเรื่อง (null = ยังไม่มี). คำแปลประเภทงาน/จังหวัด/ประเภทบ้าน อยู่ใน src/i18n/ui.json rank = ลำดับงาน High-End ในหน้าผลงานทั้งหมด (ต่อจาก 3 งานเด่น); งานอื่นเรียงตามวันที่ ใหม่ไปเก่า, date=null อยู่ท้าย.",
   "jobTypeOptions": [
     "ผ้าม่าน",
     "วอลเปเปอร์",
@@ -43,7 +43,8 @@
       "story": {
         "th": "เจ้าของบ้านอยากให้ห้องนอนมืดสนิทเวลาพักผ่อน แต่ช่วงกลางวันยังได้แสงนุ่มๆ เราจึงวางม่านสองชั้น ชั้นในเป็นผ้าโปร่งให้แสงลอดผ่าน ชั้นนอกเป็นผ้า Blackout 100% ส่วนห้องนั่งเล่นใช้ม่านลอนให้ดูโปร่งและทันสมัย แล้วใช้ม่านจีบในห้องที่อยากให้ดูหรูขึ้น จบด้วยวอลเปเปอร์โทนเดียวกับผ้า ให้ทั้งบ้านดูเป็นเรื่องเดียวกัน",
         "en": "The owners wanted bedrooms that go fully dark for rest, with soft daylight during the day. We layered sheers under 100% blackout fabric, used wave curtains in the living areas for a light, modern look, pinch pleats where the room called for more formality, and finished with wallpaper toned to the fabrics so the whole house reads as one story."
-      }
+      },
+      "rank": null
     },
     {
       "id": "navara-rangsit-klong-2",
@@ -71,7 +72,8 @@
       "story": {
         "th": "บ้านหลังนี้มีหน้าต่างบานใหญ่และแสงเข้าเยอะ เจ้าของบ้านไม่อยากให้มืดทึบ แต่ก็ไม่อยากให้แดดแรงเกินไป เราเลือกผ้า Dimout ที่กันแสงได้ราว 80-90% ทำเป็นม่านลอนให้จีบสวยเท่ากันทุกลอน และใช้มู่ลี่ในจุดที่ต้องปรับแสงบ่อย ห้องจึงสว่างสบายตาตลอดวัน",
         "en": "This home has large windows and a lot of light. The owners didn't want it dark, just calmer. We chose dimout fabric that blocks around 80-90% of light, made into wave curtains with evenly spaced folds, and added blinds where the light needs adjusting often, so the rooms stay bright and easy on the eyes all day."
-      }
+      },
+      "rank": null
     },
     {
       "id": "d-condo-vivid",
@@ -98,7 +100,8 @@
       "story": {
         "th": "ห้องคอนโดพื้นที่จำกัด ม่านจึงต้องดูเบาและไม่กินพื้นที่ เราเลือกม่านลอนที่เก็บตัวได้แคบ ใช้ผ้า Dimout โทนอ่อนช่วยกรองแดดบ่ายให้ห้องเย็นสบายขึ้น โดยห้องยังดูกว้างและสว่าง",
         "en": "In a compact condo the curtains need to feel light and take up little space. We chose wave curtains that stack neatly and a pale dimout fabric that filters the afternoon sun, keeping the room cooler while it still feels open and bright."
-      }
+      },
+      "rank": null
     },
     {
       "id": "factory-bangkok-2026-11",
@@ -114,16 +117,17 @@
       ],
       "curtainTypes": [],
       "blackout": null,
-      "cover": 2,
+      "cover": 1,
       "facebook": "https://www.facebook.com/share/p/1CcfagLaZb/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
-      "id": "house-bangkok-2026-09",
-      "folder": "IDK1 14-09-26",
-      "place": null,
+      "id": "the-plant-phahonyothin-rangsit",
+      "folder": "The Plant Phahonyothin - Rangsit 14-09-26",
+      "place": "The Plant Phahonyothin - Rangsit",
       "date": "2026-09-14",
       "province": "กรุงเทพ",
       "housing": "บ้านเดี่ยว",
@@ -140,7 +144,8 @@
       "facebook": "https://www.facebook.com/share/p/17vUqu9pba/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "samkhok",
@@ -158,11 +163,12 @@
         "มู่ลี่"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 6,
+      "cover": 2,
       "facebook": "https://www.facebook.com/share/p/1A9NtWBwPu/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "baan-klang-mueng-ramintra-83",
@@ -179,11 +185,12 @@
         "ลอน"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 1,
+      "cover": 2,
       "facebook": "https://www.facebook.com/share/p/1K1KgYR5FT/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "townhome-bangkok-2023-11",
@@ -204,7 +211,8 @@
       "facebook": "https://www.facebook.com/share/p/1CGtGNGdNr/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "baan-pool-sri",
@@ -222,11 +230,12 @@
         "ตาไก่"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 1,
+      "cover": 2,
       "facebook": "https://www.facebook.com/share/p/1E2BqCkR5P/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "ban-dong-ma-fai",
@@ -243,11 +252,12 @@
         "ลอน"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 1,
+      "cover": 5,
       "facebook": "https://www.facebook.com/share/p/1FdtJi7Bhw/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "wat-siri-sawang",
@@ -264,11 +274,12 @@
         "ลอน"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 1,
+      "cover": 2,
       "facebook": "https://www.facebook.com/share/p/18W6NEb1Yp/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "house-bangkok-2022-12",
@@ -283,11 +294,12 @@
       ],
       "curtainTypes": [],
       "blackout": null,
-      "cover": 1,
+      "cover": 3,
       "facebook": "https://www.facebook.com/share/p/1ABd8uD8sE/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "a-little-house-in-phu-kwang",
@@ -308,7 +320,8 @@
       "facebook": "https://www.facebook.com/share/p/1CjGthNF6H/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "indy-rangsit-klong-2",
@@ -317,7 +330,7 @@
       "date": "2022-07-11",
       "province": "กรุงเทพ",
       "housing": "ทาวน์โฮม",
-      "level": "ทั่วไป",
+      "level": "High-End",
       "jobTypes": [
         "ผ้าม่าน"
       ],
@@ -330,7 +343,8 @@
       "facebook": "https://www.facebook.com/share/p/1HqrxERHcP/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": 3
     },
     {
       "id": "house-bangkok-2020-08",
@@ -349,7 +363,8 @@
       "facebook": "https://www.facebook.com/share/p/1E498GpkfN/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "house-bangkok-2019-06",
@@ -358,7 +373,7 @@
       "date": "2019-06-14",
       "province": "กรุงเทพ",
       "housing": "บ้านเดี่ยว",
-      "level": "ทั่วไป",
+      "level": "High-End",
       "jobTypes": [
         "ผ้าม่าน"
       ],
@@ -371,7 +386,8 @@
       "facebook": "https://www.facebook.com/share/p/1Db6UncRFD/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": 4
     },
     {
       "id": "townhome-bangkok-2019-03",
@@ -389,11 +405,12 @@
         "พับ"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 3,
+      "cover": 2,
       "facebook": "https://www.facebook.com/share/p/18PoMELtSx/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
     },
     {
       "id": "house-phitsanulok-2019-02",
@@ -410,11 +427,316 @@
         "ตาไก่"
       ],
       "blackout": "Dimout 80-90%",
-      "cover": 3,
+      "cover": 2,
       "facebook": "https://www.facebook.com/share/p/19gA5izZB3/",
       "featured": null,
       "summary": null,
-      "story": null
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "centro-onnut-suvarnabhumi",
+      "folder": "CENTRO Onnut - Suvarnabhumi",
+      "place": "CENTRO Onnut - Suvarnabhumi",
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "High-End",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ลอน"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 4,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": 1
+    },
+    {
+      "id": "house-bangkok-n01",
+      "folder": "IDK1",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "High-End",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ลอน",
+        "มู่ลี่"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 4,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": 2
+    },
+    {
+      "id": "condo-bangkok-n10",
+      "folder": "IDK10",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "คอนโด",
+      "level": "High-End",
+      "jobTypes": [
+        "ผ้าม่าน",
+        "มู่ลี่ไม้"
+      ],
+      "curtainTypes": [
+        "จีบ",
+        "มู่ลี่"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": 5
+    },
+    {
+      "id": "partition-bangkok-n02",
+      "folder": "IDK2",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ฉากกั้นห้อง/แอร์"
+      ],
+      "curtainTypes": [],
+      "blackout": null,
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "partition-bangkok-n03",
+      "folder": "IDK3",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ฉากกั้นห้อง/แอร์"
+      ],
+      "curtainTypes": [],
+      "blackout": null,
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "partition-bangkok-n04",
+      "folder": "IDK4",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ฉากกั้นห้อง/แอร์"
+      ],
+      "curtainTypes": [],
+      "blackout": null,
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "partition-bangkok-n05",
+      "folder": "IDK5",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ฉากกั้นห้อง/แอร์"
+      ],
+      "curtainTypes": [],
+      "blackout": null,
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "partition-bangkok-n06",
+      "folder": "IDK6",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ฉากกั้นห้อง/แอร์"
+      ],
+      "curtainTypes": [],
+      "blackout": null,
+      "cover": 2,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "house-bangkok-n08",
+      "folder": "IDK8",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ลอน",
+        "พับ"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "house-bangkok-n09",
+      "folder": "IDK9",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ลอน",
+        "พับ"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 2,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "house-bangkok-n11",
+      "folder": "IDK11",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ตาไก่"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 3,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "house-bangkok-n12",
+      "folder": "IDK12",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "จีบ"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 3,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "house-bangkok-n13",
+      "folder": "IDK13",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ลอน",
+        "มู่ลี่"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
+    },
+    {
+      "id": "house-bangkok-n14",
+      "folder": "IDK14",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "บ้านเดี่ยว",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ผ้าม่าน"
+      ],
+      "curtainTypes": [
+        "ตาไก่"
+      ],
+      "blackout": "Dimout 80-90%",
+      "cover": 3,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
     }
   ]
 }
