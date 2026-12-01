@@ -1,7 +1,25 @@
 ---
 import "../styles/global.css";
-import { fullName, url, type Lang } from "../lib/data";
-const { title, description = "", lang = "th", alt = "/" } = Astro.props as { title?: string; description?: string; lang?: Lang; alt?: string };
+import { getImage } from "astro:assets";
+import { fullName, url, photo, site, L, type Lang } from "../lib/data";
+const { title, description = "", lang = "th", alt = "/", image, jsonld = [] } = Astro.props as { title?: string; description?: string; lang?: Lang; alt?: string; image?: ImageMetadata; jsonld?: object[] };
+const abs = (p: string) => new URL(p, Astro.site).href;
+const desc = description || `${fullName(lang)} · ${lang === "th" ? "ผ้าม่าน วอลเปเปอร์ มู่ลี่ไม้ ม่านม้วน สั่งตัดตามหน้างาน" : "Made-to-measure curtains, wallpaper, wooden and roller blinds"} · ${L(site.business.area, lang)}`;
+const ogImg = abs((await getImage({ src: image ?? photo(site.hero.photo), format: "jpg", width: 1200, height: 630, fit: "cover" })).src);
+const canonical = abs(url(alt, lang));
+const c = site.contact;
+const business = {
+  "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": abs(url("/", "th")) + "#business",
+  name: fullName(lang), alternateName: [fullName(lang === "th" ? "en" : "th"), site.business.brand],
+  url: abs(url("/", lang)), image: ogImg, logo: abs(url("/apple-touch-icon.png")), description: desc,
+  telephone: c.phones, sameAs: [c.facebookUrl, c.lineUrl].filter(Boolean),
+  address: { "@type": "PostalAddress", streetAddress: lang === "th" ? "67/89 ซอยคลองหลวง 17" : "67/89 Soi Khlong Luang 17", addressLocality: lang === "th" ? "คลองหลวง" : "Khlong Luang", addressRegion: lang === "th" ? "ปทุมธานี" : "Pathum Thani", postalCode: "12120", addressCountry: "TH" },
+  geo: { "@type": "GeoCoordinates", latitude: 14.0192358, longitude: 100.6103048 }, hasMap: c.mapUrl,
+  openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "21:00" }],
+  areaServed: L(site.business.area, lang),
+  knowsAbout: lang === "th" ? ["ผ้าม่าน", "วอลเปเปอร์", "มู่ลี่ไม้", "ม่านม้วน", "ฉากกั้นห้อง"] : ["Curtains", "Wallpaper", "Wooden blinds", "Roller blinds", "Room dividers"],
+};
+const ld = [business, ...jsonld];
 // `alt` is this page's path without the language prefix, e.g. "/portfolio/".
 const name = fullName(lang);
 const other: Lang = lang === "th" ? "en" : "th";
@@ -13,11 +31,25 @@ const otherHref = url(alt, other);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title ? `${title} · ${name}` : name}</title>
-    {description && <meta name="description" content={description} />}
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={fullName(lang)} />
+    <meta property="og:title" content={title ? `${title} · ${name}` : name} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImg} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={lang === "th" ? "th_TH" : "en_US"} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="sitemap" href={url("/sitemap.xml")} />
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
     <link rel="icon" type="image/png" href={url("/favicon.png")} />
     <link rel="apple-touch-icon" href={url("/apple-touch-icon.png")} />
-    <link rel="alternate" hreflang="th" href={url(alt, "th")} />
-    <link rel="alternate" hreflang="en" href={url(alt, "en")} />
+    <link rel="alternate" hreflang="th" href={abs(url(alt, "th"))} />
+    <link rel="alternate" hreflang="en" href={abs(url(alt, "en"))} />
+    <link rel="alternate" hreflang="x-default" href={abs(url(alt, "th"))} />
     <meta name="lang-alt" content={otherHref} />
     <script is:inline define:vars={{ lang, otherHref }}>
       // Remember the chosen language: Thai pages send visitors who chose English to the English page.
