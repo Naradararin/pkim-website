@@ -5,4 +5,4 @@ import { brandName, site, type Lang } from "../lib/data";
 const { lang, size = 44 } = Astro.props as { lang: Lang; size?: number };
 ---
 <Image src={logo} alt={site.business.brand} width={size} height={size} densities={[1, 2]} format="webp" class="logo-img" loading="eager" />
-<span class="logo-txt"><b>{site.business.brand}</b><small><i>by</i> {brandName(lang)}</small></span>
+<span class="logo-txt"><b>{site.business.brand}</b><small><i>by</i> <span class={lang === "th" ? "kn" : undefined}>{brandName(lang)}</span></small></span>

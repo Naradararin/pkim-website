@@ -246,7 +246,7 @@ const lead = L(site.hero.lead, lang);
     </section>
   </main>
 
-  <footer class="ft"><div class="wrap"><span>© {new Date().getFullYear()} {site.business.brand} by {brandName(lang)}</span><span>{c.phones.join(" · ")} · LINE {c.line}</span></div></footer>
+  <footer class="ft"><div class="wrap"><span>© {new Date().getFullYear()} {site.business.brand} by <span class={lang === "th" ? "kn" : undefined}>{brandName(lang)}</span></span><span>{c.phones.join(" · ")} · LINE {c.line}</span></div></footer>
   <div class="fab">
     <a href={line} aria-label="LINE"><Icon name="line" /></a>
     <a href={telHref(c.phones[0])} aria-label={t(lang, "contact.phone")}><Icon name="phone" /></a>
