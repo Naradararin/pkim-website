@@ -21,7 +21,7 @@ const heroPics = [...new Set(featured.flatMap((j) => j.photos.filter((_, n) => !
         {[0, 1, 2, 3, 4].map((i) => <div class={`c c${i + 1}`} data-speed={[0.12, -0.08, 0.2, -0.14, 0.06][i]}><div class="fl">{[i, i + 5, i + 10].filter((k) => heroPics[k]).map((k, n) => <Img class={n === 0 ? "on" : ""} src={heroPics[k]} alt="" sizes="(max-width: 760px) 50vw, 30vw" widths={[480, 960]} loading={n === 0 ? "eager" : "lazy"} />)}</div></div>)}
       </div>
       <div class="wrap type">
-        <span class="eyebrow">{fullName(lang)} · {t(lang, "works.eyebrow")}</span>
+        <span class="eyebrow">{site.business.brand} by <span class={lang === "th" ? "kn" : undefined}>{L(site.business.name, lang)}</span> · {t(lang, "works.eyebrow")}</span>
         <h1>{L(P.heroTitle, lang)}</h1>
         <span class="hand">{lang === "th" ? "Our Stories" : "Our Stories"}</span>
         <T as="p" s={P.heroLead} lang={lang} />

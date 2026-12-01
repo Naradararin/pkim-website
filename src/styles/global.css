@@ -1,6 +1,12 @@
 /* ===== FONTS — change fonts here only =====
    Self-hosted files live in src/assets/fonts/. Google fonts are linked in src/layouts/Base.astro. */
 @font-face {
+  font-family: "Mitr";
+  src: url("../assets/fonts/Mitr-ExtraLight.woff2") format("woff2");
+  font-weight: 200;
+  font-display: swap;
+}
+@font-face {
   font-family: "SOV_wong";
   src: url("../assets/fonts/SOV_wong.woff2") format("woff2");
   font-display: swap;
@@ -616,7 +622,7 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .intro .roll { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; overflow: hidden; transition: opacity .5s; }
 .intro .roll > div { display: grid; justify-items: center; width: 100%; text-align: center; animation: roll 3.5s cubic-bezier(.45,0,.25,1) both; will-change: transform; }
 .intro .roll span { font-family: "Playfair Display", serif; font-size: clamp(44px, 9vw, 130px); line-height: 1; letter-spacing: .06em; text-transform: uppercase; color: var(--fg); }
-.intro .roll span.th, .hero3 .mega.th { font-family: var(--font-logo); font-weight: 400; letter-spacing: 0; text-transform: none; }
+.intro .roll span.th, .hero3 .mega.th { font-family: "Mitr", var(--font-logo); font-weight: 200; letter-spacing: 0; text-transform: none; }
 .hero3 .mega.th { font-size: clamp(48px, 11vw, 180px); line-height: 1.25; }
 .intro .roll span:nth-child(even) { font-family: "Pinyon Script", cursive; text-transform: none; color: var(--accent); letter-spacing: 0; }
 @keyframes roll { from { transform: translateY(42%); } to { transform: translateY(-42%); } }
@@ -740,3 +746,6 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .cs-hero[data-full]:hover .zoom { opacity: 1; }
 .cs-hero[data-full] a, .cs-hero[data-full] button { cursor: pointer; }
 .lb-slide { min-height: 0; overflow: hidden; } .lb-slide img { width: auto; height: auto; max-height: calc(100dvh - 112px); }
+
+/* Thai shop name เกษสินีการม่าน: Mitr ExtraLight 200 */
+.kn { font-family: "Mitr", var(--font-logo); font-weight: 200; letter-spacing: 0; }

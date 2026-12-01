@@ -737,6 +737,26 @@
       "summary": null,
       "story": null,
       "rank": null
+    },
+    {
+      "id": "office-bangkok-n15",
+      "folder": "IDK15",
+      "place": null,
+      "date": null,
+      "province": "กรุงเทพ",
+      "housing": "สำนักงาน",
+      "level": "ทั่วไป",
+      "jobTypes": [
+        "ม่านม้วน"
+      ],
+      "curtainTypes": [],
+      "blackout": "Sunscreen",
+      "cover": 1,
+      "facebook": null,
+      "featured": null,
+      "summary": null,
+      "story": null,
+      "rank": null
     }
   ]
 }
