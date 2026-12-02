@@ -304,7 +304,7 @@ const feats = [
     } else ready.then(go);
     // Hero slideshow
     const sls = [...document.querySelectorAll<HTMLElement>(".hero4 .sl")], dts = [...document.querySelectorAll<HTMLElement>(".hero4 .dots i")];
-    if (sls.length > 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) { let n = 0; setInterval(() => { sls[n].classList.remove("on"); dts[n].classList.remove("on"); n = (n + 1) % sls.length; sls[n].classList.add("on"); dts[n].classList.add("on"); }, 5500); }
+    if (sls.length > 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) { let n = 0; setInterval(() => { sls.forEach((e) => e.classList.remove("was")); sls[n].classList.replace("on", "was"); dts[n].classList.remove("on"); n = (n + 1) % sls.length; sls[n].classList.add("on"); dts[n].classList.add("on"); }, 5500); }
     // Scroll-scrubbed sections: --p goes 0 -> 1 while the sticky stage is pinned
     const scrubs = [...document.querySelectorAll<HTMLElement>("[data-scrub]")];
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;

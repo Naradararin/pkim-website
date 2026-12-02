@@ -753,8 +753,10 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 /* Hero v4 (client ref): full-bleed photo slideshow, soft light veil, serif title, gold pill, icon strip */
 .hero4 { position: relative; min-height: 100svh; display: flex; align-items: center; overflow: hidden; background: var(--bg); }
 .hero4 .slides, .hero4 .sl { position: absolute; inset: 0; }
-.hero4 .sl { opacity: 0; transition: opacity 1.6s var(--ease); }
-.hero4 .sl.on { opacity: 1; }
+.hero4 .slides { z-index: 0; isolation: isolate; }
+.hero4 .sl { clip-path: inset(0 0 0 100%); z-index: 0; }
+.hero4 .sl.was { clip-path: inset(0); z-index: 1; }
+.hero4 .sl.on { clip-path: inset(0); z-index: 2; transition: clip-path 1.4s cubic-bezier(.7,0,.2,1); }
 .hero4 .sl img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); transition: transform 7s linear; }
 .hero4 .sl.on img { transform: scale(1); }
 .hero4 .veil { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(248,245,239,.88) 0%, rgba(248,245,239,.55) 32%, rgba(248,245,239,0) 58%); }
