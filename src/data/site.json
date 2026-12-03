@@ -4,7 +4,7 @@
   "business": {
     "name": {
       "th": "เกษสินีการม่าน",
-      "en": "Kasinee Curtains"
+      "en": "Kessinee Curtains"
     },
     "brand": "Golden Lux Curtain & Blinds",
     "area": {
@@ -28,8 +28,8 @@
   },
   "about": {
     "title": {
-      "th": "ทุกห้องมีแสงของมันเอง เราแค่ช่วยจัดให้ลงตัว",
-      "en": "Every room has its own light. We help it fall just right"
+      "th": "ค้นหาผ้าม่านคุณภาพ เพื่อยกระดับการอยู่อาศัยของคุณ",
+      "en": "Find quality curtains that elevate the way you live"
     },
     "text": {
       "th": "เราเริ่มจากงานผ้าม่านบ้านทีละหลัง และยังทำงานแบบนั้นมาจนถึงวันนี้ ไปดูหน้างานจริง วัดเอง ช่วยเลือกผ้าให้เข้ากับแสงและการใช้ห้อง แล้วติดตั้งจนเรียบร้อย สิ่งที่เราไม่ยอมลดคือความเนี้ยบของงานที่ลูกค้าต้องอยู่กับมันทุกวัน",
@@ -251,6 +251,72 @@
           },
           {
             "job": "house-bangkok-2022-12",
+            "n": 5
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "name": {
+          "th": "ม่านม้วน",
+          "en": "Roller Blinds"
+        },
+        "sub": {
+          "th": "สำนักงาน ห้องทำงาน และหน้าต่างที่ต้องการความเรียบ",
+          "en": "Offices, studies and windows that call for a clean look"
+        },
+        "description": {
+          "th": "ม่านม้วนสั่งตัดตามขนาดหน้าต่างจริง ดึงขึ้นลงง่าย ดูเรียบร้อย มีให้เลือกทั้งแบบ Sunscreen ที่ลดแสงจ้าแต่ยังมองเห็นวิวด้านนอก และแบบทึบแสง",
+          "en": "Made-to-measure roller blinds that pull up and down easily for a tidy look. Choose Sunscreen fabric that cuts glare while keeping the view, or a blackout fabric."
+        },
+        "specs": [
+          [
+            {
+              "th": "รูปแบบ",
+              "en": "Types"
+            },
+            {
+              "th": "Sunscreen · ทึบแสง",
+              "en": "Sunscreen · Blackout"
+            }
+          ],
+          [
+            {
+              "th": "เหมาะกับ",
+              "en": "Best for"
+            },
+            {
+              "th": "สำนักงาน ห้องทำงาน ห้องนอน",
+              "en": "Offices, studies, bedrooms"
+            }
+          ],
+          [
+            {
+              "th": "ขนาด",
+              "en": "Size"
+            },
+            {
+              "th": "สั่งตัดตามหน้างาน",
+              "en": "Made to measure"
+            }
+          ]
+        ],
+        "jobType": "ม่านม้วน",
+        "photos": [
+          {
+            "job": "office-bangkok-n15",
+            "n": 1
+          },
+          {
+            "job": "office-bangkok-n15",
+            "n": 3
+          },
+          {
+            "job": "factory-bangkok-2026-11",
+            "n": 1
+          },
+          {
+            "job": "office-bangkok-n15",
             "n": 5
           }
         ]
