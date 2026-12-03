@@ -7,7 +7,7 @@ import Img from "../components/Img.astro";
 import T from "../components/T.astro";
 import Tile from "../components/Tile.astro";
 import Icon from "../components/Icon.astro";
-import { jobs, url, t, view, lineHref, type Job, type Lang } from "../lib/data";
+import { jobs, fullName, url, t, view, lineHref, type Job, type Lang } from "../lib/data";
 
 const { job: j, lang } = Astro.props as { job: Job; lang: Lang };
 const v = view(j, lang);
@@ -34,7 +34,10 @@ for (const p of j.photos) fullUrls.set(p, (await getImage({ src: p, format: "web
 const chapters: ImageMetadata[][] = [];
 for (let i = 0; i < rest.length; i += 3) chapters.push(rest.slice(i, i + 3));
 ---
-<Base lang={lang} alt={alt} title={v.title} description={`${v.title} · ${v.jobTypes.join(", ")} · ${v.province}`}>
+<Base lang={lang} alt={alt} title={v.title} image={j.coverImg} description={[v.title, v.subtitle, v.jobTypes.join(", "), v.curtainTypes.join(", "), j.blackout, v.summary].filter(Boolean).join(" · ")} jsonld={[{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: fullName(lang), item: new URL(url("/", lang), Astro.site).href },
+  { "@type": "ListItem", position: 2, name: t(lang, "nav.portfolio"), item: new URL(url("/portfolio/", lang), Astro.site).href },
+  { "@type": "ListItem", position: 3, name: v.title, item: new URL(url(alt, lang), Astro.site).href } ] }]}>
   <WorksHeader lang={lang} alt={alt} job />
   <main>
     <section class="scene cs-hero" data-full={fullUrls.get(j.coverImg)} role="button" tabindex="0" aria-label={t(lang, "job.viewFull")}>
