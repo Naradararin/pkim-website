@@ -303,13 +303,13 @@ const feats = [
     const heroImgs = [...document.querySelectorAll<HTMLImageElement>(".hero4 .sl.on img")];
     const ready = Promise.race([
       Promise.all([document.fonts.ready, ...heroImgs.map((i) => i.decode().catch(() => {}))]),
-      new Promise((r) => setTimeout(r, 1800)),
+      new Promise((r) => setTimeout(r, 900)),
     ]);
     const go = () => { root.classList.add("hero-go"); root.classList.remove("hero-wait"); };
     if (root.classList.contains("intro-on")) {
-      Promise.all([ready, new Promise((r) => setTimeout(r, 1300))]).then(() => {
+      Promise.all([ready, new Promise((r) => setTimeout(r, 600))]).then(() => {
         root.classList.add("intro-open"); go();
-        setTimeout(() => root.classList.remove("intro-on", "intro-open"), 1300);
+        setTimeout(() => root.classList.remove("intro-on", "intro-open"), 900);
       });
     } else ready.then(go);
     // Crew videos in "why us" #3: play only while visible
