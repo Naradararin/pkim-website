@@ -27,6 +27,7 @@ const heroJob = jobs.find((j) => j.id === site.hero.photo.job);
 const lead = L(site.hero.lead, lang);
 import glLogo from "../assets/brand/gl-logo.png";
 import owners from "../assets/brand/owners.jpg";
+import whyCrew from "../assets/brand/why-crew.jpg";
 const crewPics = Object.entries(import.meta.glob<{ default: ImageMetadata }>("../assets/crew/*.jpg", { eager: true })).sort(([a], [b]) => a.localeCompare(b)).map(([, m]) => m.default);
 const heroSlides = [photo(site.hero.photo), ...jobs.filter((j) => j.level === "High-End" && j.id !== site.hero.photo.job).map((j) => j.coverImg)].slice(0, 3);
 const feats = [
@@ -184,7 +185,7 @@ const feats = [
         </div>
         <div class="why-grid">
           <div class="why-photo">
-            <Img src={photo(site.why.photo)} alt={t(lang, "why.photoAlt")} sizes="(max-width: 900px) 100vw, 600px" />
+            <Img src={whyCrew} alt={t(lang, "why.photoAlt")} sizes="(max-width: 900px) 100vw, 600px" />
           </div>
           <div class="points">
             {site.why.points.map((p, i) => (
@@ -199,10 +200,7 @@ const feats = [
                 )}
                 <div>
                   <h3><span class="n">{i + 1}</span><T s={p.title} lang={lang} /></h3>
-                  <div class="cmp">
-                    <div class="other"><small>{t(lang, "why.other")}</small><T s={p.other} lang={lang} /></div>
-                    <div class="ours"><small>{t(lang, "why.ours")}</small><T s={p.ours} lang={lang} /></div>
-                  </div>
+                  <T as="p" class="desc" s={p.text} lang={lang} />
                 </div>
               </article>
             ))}
@@ -307,7 +305,7 @@ const feats = [
     ]);
     const go = () => { root.classList.add("hero-go"); root.classList.remove("hero-wait"); };
     if (root.classList.contains("intro-on")) {
-      Promise.all([ready, new Promise((r) => setTimeout(r, 600))]).then(() => {
+      Promise.all([ready, new Promise((r) => setTimeout(r, 2000))]).then(() => {
         root.classList.add("intro-open"); go();
         setTimeout(() => root.classList.remove("intro-on", "intro-open"), 900);
       });

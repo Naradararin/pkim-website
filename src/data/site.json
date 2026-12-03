@@ -29,7 +29,7 @@
   "about": {
     "title": {
       "th": "ค้นหาผ้าม่านคุณภาพ เพื่อยกระดับการอยู่อาศัยของคุณ",
-      "en": "Find quality curtains that elevate the way you live"
+      "en": "Discover premium curtain pieces designed to elevate your living space"
     },
     "text": {
       "th": "เราเริ่มจากงานผ้าม่านบ้านทีละหลัง และยังทำงานแบบนั้นมาจนถึงวันนี้ ไปดูหน้างานจริง วัดเอง ช่วยเลือกผ้าให้เข้ากับแสงและการใช้ห้อง แล้วติดตั้งจนเรียบร้อย สิ่งที่เราไม่ยอมลดคือความเนี้ยบของงานที่ลูกค้าต้องอยู่กับมันทุกวัน",
@@ -329,8 +329,8 @@
       "en": "Look closer and you'll see the difference"
     },
     "lead": {
-      "th": "ภาพจากหน้างานจริง ชี้ให้เห็นทีละจุดว่างานของเราต่างจากงานทั่วไปตรงไหน",
-      "en": "A real job site, point by point: where our work differs"
+      "th": "เหตุผลที่ลูกค้าไว้ใจให้เราดูแลหน้าต่างทุกบาน",
+      "en": "Why homeowners trust us with every window"
     },
     "photo": {
       "job": "wat-siri-sawang",
@@ -338,19 +338,13 @@
     },
     "points": [
       {
-        "x": 62,
-        "y": 18,
         "title": {
-          "th": "ช่วยเลือกผ้าและสี",
-          "en": "Help choosing fabric and colour"
+          "th": "มีผ้าม่านทางเลือกเพื่อสุขภาพ",
+          "en": "Healthier living"
         },
-        "other": {
-          "th": "ให้เปิดแค็ตตาล็อกเลือกเอง",
-          "en": "Hand you a catalogue to pick alone"
-        },
-        "ours": {
-          "th": "ช่วยเลือกผ้าและสีให้เข้ากับห้อง แสง และเฟอร์นิเจอร์",
-          "en": "We help match fabric and colour to your room, light and furniture"
+        "text": {
+          "th": "ผ้าม่านลดการสะสมของฝุ่น ช่วยป้องกันอาการภูมิแพ้ และผ้าม่าน Pet friendly",
+          "en": "Anti-dust and mite, allergy-care curtains and pet-friendly curtains"
         },
         "photo": {
           "job": "minburi-private-residence",
@@ -358,19 +352,13 @@
         }
       },
       {
-        "x": 40,
-        "y": 58,
         "title": {
-          "th": "เนื้อผ้าและการเย็บ",
-          "en": "Fabric and sewing"
+          "th": "ทักษะการตัดเย็บมืออาชีพ",
+          "en": "Skilled customized curtains"
         },
-        "other": {
-          "th": "จีบไม่เท่ากัน ชายม่านเย็บไม่เรียบ",
-          "en": "Uneven pleats and rough hems"
-        },
-        "ours": {
-          "th": "คุมระยะจีบให้เท่ากัน ชายม่านเก็บเรียบ ทิ้งตัวสวย",
-          "en": "Even pleats and clean hems that hang beautifully"
+        "text": {
+          "th": "จบงานสวย รับประกันคุณภาพระยะยาว",
+          "en": "Long-lasting quality"
         },
         "photo": {
           "job": "d-condo-vivid",
@@ -378,23 +366,31 @@
         }
       },
       {
-        "x": 74,
-        "y": 66,
         "title": {
-          "th": "วัดและติดตั้งเอง",
-          "en": "Measured and installed by us"
+          "th": "บริการใส่ใจทุกขั้นตอน",
+          "en": "Premium materials"
         },
-        "other": {
-          "th": "ให้ลูกค้าวัดเอง หรือส่งต่อช่างภายนอก",
-          "en": "You measure, or it's passed to outside fitters"
-        },
-        "ours": {
-          "th": "เราวัดหน้างานเองและติดตั้งจนเสร็จ รับผิดชอบงานทั้งหมด",
-          "en": "We measure on site and install it ourselves, start to finish"
+        "text": {
+          "th": "ตั้งแต่วัดหน้างาน ช่วยเลือกผ้า จนติดตั้งเสร็จ ทีมช่างของเราเอง",
+          "en": "Elegant finishes"
         },
         "photo": {
           "job": "wat-siri-sawang",
           "n": 6
+        }
+      },
+      {
+        "title": {
+          "th": "ราคาจับต้องได้",
+          "en": "Affordable pricing"
+        },
+        "text": {
+          "th": "เริ่มต้น 290.- บาท/หลา",
+          "en": "Starting from 290 THB/yard"
+        },
+        "photo": {
+          "job": "navara-rangsit-klong-2",
+          "n": 1
         }
       }
     ]
