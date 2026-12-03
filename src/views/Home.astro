@@ -25,6 +25,7 @@ const megaText = lang === "th" ? "เกษสินีการม่าน" : 
 const megaChars = [...new Intl.Segmenter("th", { granularity: "grapheme" }).segment(megaText)].map((g) => g.segment);
 const heroJob = jobs.find((j) => j.id === site.hero.photo.job);
 const lead = L(site.hero.lead, lang);
+const crewPics = Object.entries(import.meta.glob<{ default: ImageMetadata }>("../assets/crew/*.jpg", { eager: true })).sort(([a], [b]) => a.localeCompare(b)).map(([, m]) => m.default);
 const heroSlides = [photo(site.hero.photo), ...jobs.filter((j) => j.level === "High-End" && j.id !== site.hero.photo.job).map((j) => j.coverImg)].slice(0, 3);
 const feats = [
   { icon: '<path d="M3 17 17 3l4 4L7 21H3z"/><path d="m6 14 2 2m1-5 2 2m1-5 2 2m1-5 2 2"/>', text: lang === "th" ? "วัดหน้างาน สั่งตัดตามจริง" : "Measured on site, made to fit" },
@@ -186,7 +187,14 @@ const feats = [
           <div class="points">
             {site.why.points.map((p, i) => (
               <article class="point" id={`pt-${i + 1}`}>
-                <div class="im"><Img src={photo(p.photo)} alt="" sizes="(max-width: 520px) 100vw, 120px" widths={[300, 640]} /></div>
+                {i === 2 ? (
+                  <div class="im crew" aria-label={lang === "th" ? "ทีมช่างของเราขณะติดตั้งหน้างาน" : "Our team installing on site"}>
+                    {[1, 2, 3].map((n) => <video src={url(`/media/crew-${n}.mp4`)} poster={url(`/media/crew-${n}.jpg`)} muted loop playsinline preload="none" data-crew-video />)}
+                    {crewPics.map((ref) => <Img src={ref} alt="" sizes="(max-width: 520px) 60vw, 260px" widths={[400, 700]} />)}
+                  </div>
+                ) : (
+                  <div class="im"><Img src={photo(p.photo)} alt="" sizes="(max-width: 520px) 100vw, 120px" widths={[300, 640]} /></div>
+                )}
                 <div>
                   <h3><span class="n">{i + 1}</span><T s={p.title} lang={lang} /></h3>
                   <div class="cmp">
@@ -302,6 +310,12 @@ const feats = [
         setTimeout(() => root.classList.remove("intro-on", "intro-open"), 1300);
       });
     } else ready.then(go);
+    // Crew videos in "why us" #3: play only while visible
+    const cv = [...document.querySelectorAll<HTMLVideoElement>("[data-crew-video]")];
+    if (cv.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const vo = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target as HTMLVideoElement; if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: .4 });
+      cv.forEach((v) => vo.observe(v));
+    }
     // Hero slideshow
     const sls = [...document.querySelectorAll<HTMLElement>(".hero4 .sl")], dts = [...document.querySelectorAll<HTMLElement>(".hero4 .dots i")];
     if (sls.length > 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) { let n = 0; setInterval(() => { sls.forEach((e) => e.classList.remove("was")); sls[n].classList.replace("on", "was"); dts[n].classList.remove("on"); n = (n + 1) % sls.length; sls[n].classList.add("on"); dts[n].classList.add("on"); }, 5500); }

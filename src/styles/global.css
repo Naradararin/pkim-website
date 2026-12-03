@@ -793,3 +793,11 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
   .ft4:nth-child(3) { border-left: 0; }
   .ft4:nth-child(n+3) { border-top: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
 }
+
+/* Why us #3: crew videos + photos strip (scroll sideways) */
+.point:has(.crew) { grid-template-columns: 1fr; }
+.point .im.crew { aspect-ratio: auto; display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--radius-sm); }
+.point .im.crew::-webkit-scrollbar { display: none; }
+.point .im.crew > * { flex: 0 0 auto; height: clamp(260px, 34vw, 340px); width: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius-sm); scroll-snap-align: start; background: var(--line); }
+.point .im.crew > video { aspect-ratio: 9 / 16; }
+.point .im.crew img { transform: none !important; }
