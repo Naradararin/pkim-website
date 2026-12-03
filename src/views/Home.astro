@@ -21,10 +21,12 @@ const line = lineHref(lang);
 const heroPics = jobs.filter((j) => j.level === "High-End" && j.id !== site.hero.photo.job).flatMap((j) => j.photos.slice(2, 4)).slice(0, 3);
 const morePics = jobs.filter((j) => j.level !== "High-End").flatMap((j) => j.photos.slice(0, 1)).slice(0, 6);
 const aboutPics = [heroPics[2] ?? morePics[2], morePics[3], morePics[4]];
-const megaText = lang === "th" ? "เกษสินีการม่าน" : "GOLDEN LUX";
-const megaChars = [...new Intl.Segmenter("th", { granularity: "grapheme" }).segment(megaText)].map((g) => g.segment);
+
+
 const heroJob = jobs.find((j) => j.id === site.hero.photo.job);
 const lead = L(site.hero.lead, lang);
+import glLogo from "../assets/brand/gl-logo.png";
+import owners from "../assets/brand/owners.jpg";
 const crewPics = Object.entries(import.meta.glob<{ default: ImageMetadata }>("../assets/crew/*.jpg", { eager: true })).sort(([a], [b]) => a.localeCompare(b)).map(([, m]) => m.default);
 const heroSlides = [photo(site.hero.photo), ...jobs.filter((j) => j.level === "High-End" && j.id !== site.hero.photo.job).map((j) => j.coverImg)].slice(0, 3);
 const feats = [
@@ -57,7 +59,7 @@ const feats = [
     <!-- 1 HERO: curtain-opening intro, then a scroll-scrubbed collage that opens into one full photo -->
     <script is:inline define:vars={{ lang }}>try{var R=document.documentElement;if(!matchMedia("(prefers-reduced-motion: reduce)").matches){R.classList.add("hero-wait");var k="gl-intro-"+lang;if(!sessionStorage.getItem(k)){R.classList.add("intro-on");sessionStorage.setItem(k,"1")}}}catch(e){}</script>
     <div class="intro" data-intro aria-hidden="true">
-      <div class="roll"><div>{Array.from({ length: 8 }, (_, i) => <span class={i % 2 ? "sc" : lang === "th" ? "th" : ""}>{i % 2 ? "Golden Lux" : megaText}</span>)}</div></div>
+      <div class="roll logo"><Img src={glLogo} alt="" widths={[360, 720]} sizes="(max-width: 760px) 60vw, 360px" loading="eager" /><span class="tag">Dress your windows, Define your space</span></div>
       <i class="cl l" /><i class="cl r" />
     </div>
     <section class="hero4" id="top">
@@ -93,7 +95,7 @@ const feats = [
           </div>
           <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
             <defs><path id="arc" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
-            <text><textPath href="#arc">KASINEE CURTAINS · SINCE 2012 · GOLDEN LUX · </textPath></text>
+            <text><textPath href="#arc">KESSINEE CURTAINS · SINCE 2012 · GOLDEN LUX · </textPath></text>
             <text x="100" y="112" text-anchor="middle" class="mid">{lang === "th" ? "2555" : "2012"}</text>
           </svg>
         </div>
@@ -105,7 +107,7 @@ const feats = [
             </div>
           ))}
           <div class="col story" style="--i:3">
-            <div class="im"><Img src={photo(site.about.photo)} alt="" sizes="(max-width: 760px) 100vw, 50vw" widths={[900]} /></div>
+            <div class="im owners"><Img src={owners} alt={lang === "th" ? "คุณขิมและทีมที่หน้าร้าน Golden Lux" : "Miss Kim and the team at the Golden Lux showroom"} sizes="(max-width: 760px) 100vw, 50vw" widths={[900]} /></div>
             <div class="cap"><T as="p" s={site.about.text} lang={lang} /><span class="sign">{L(site.about.sign, lang)}</span></div>
           </div>
         </div>
@@ -305,7 +307,7 @@ const feats = [
     ]);
     const go = () => { root.classList.add("hero-go"); root.classList.remove("hero-wait"); };
     if (root.classList.contains("intro-on")) {
-      Promise.all([ready, new Promise((r) => setTimeout(r, 1400))]).then(() => {
+      Promise.all([ready, new Promise((r) => setTimeout(r, 2200))]).then(() => {
         root.classList.add("intro-open"); go();
         setTimeout(() => root.classList.remove("intro-on", "intro-open"), 1300);
       });
