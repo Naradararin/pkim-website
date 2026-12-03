@@ -690,7 +690,7 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 @keyframes spin { to { rotate: 360deg; } }
 .about3 .cols { display: flex; gap: 10px; height: min(78svh, 720px); }
 .about3 .col { position: relative; flex: 1; min-width: 0; border-radius: 18px; overflow: hidden; transition: flex 1s cubic-bezier(.7,0,.2,1); }
-.about3 .col.story { flex: 1.7; }
+.about3 .col.tell { flex: 1.7; }
 .about3 .cols:hover .col { flex: .8; }
 .about3 .cols:hover .col:hover { flex: 2.6; }
 .about3 .im { position: absolute; inset: 0; clip-path: inset(100% 0 0 0); transition: clip-path 1.3s cubic-bezier(.7,0,.2,1) calc(var(--i) * .15s); }
@@ -702,12 +702,12 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .about3 .cols.on .cap { opacity: 1; translate: none; }
 .about3 .cap b { font-family: var(--display); font-stretch: var(--display-stretch); font-weight: 200; font-size: clamp(40px, 4.4vw, 68px); line-height: 1; color: var(--accent-text); }
 .about3 .cap span { font-size: 13px; color: var(--muted); }
-.about3 .story .cap p { font-size: 14.5px; line-height: 1.7; color: var(--fg); }
-.about3 .story .sign { font-family: var(--display); font-stretch: var(--display-stretch); font-weight: 100; font-size: 30px; color: var(--accent-text); }
+.about3 .tell .cap p { font-size: 14.5px; line-height: 1.7; color: var(--fg); }
+.about3 .tell .sign { font-family: var(--display); font-stretch: var(--display-stretch); font-weight: 100; font-size: 30px; color: var(--accent-text); }
 @media (max-width: 860px) {
   .about3 .cols { flex-direction: column; height: auto; }
   .about3 .col { height: 62vw; flex: none !important; }
-  .about3 .col.story { height: auto; min-height: 110vw; }
+  .about3 .col.tell { height: auto; min-height: 110vw; }
   .about3 .head { align-items: center; }
 }
 @media (prefers-reduced-motion: reduce) { .about3 .im, .about3 .cap, .about3 .w > span { clip-path: none; opacity: 1; translate: none; transform: none; transition: none; } }
@@ -810,3 +810,10 @@ body { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 /* 4 products on desktop */
 @media (min-width: 761px) { .pgrid { grid-template-columns: repeat(4, 1fr); gap: 48px 22px; } }
 .about3 .col .im.owners img { object-position: 50% 20%; }
+/* About intro card: owners' photo fills the whole card (undo the portfolio .story rules) */
+.about3 .col.tell .im img { object-position: 50% 25%; }
+@media (max-width: 860px) {
+  .about3 .col.tell { min-height: 0; height: auto; display: grid; overflow: visible; }
+  .about3 .col.tell .im { position: relative; aspect-ratio: 3 / 4; border-radius: 18px; overflow: hidden; }
+  .about3 .col.tell .cap { position: relative; left: 0; right: 0; bottom: 0; margin-top: 10px; }
+}
