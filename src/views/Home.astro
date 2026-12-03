@@ -305,7 +305,7 @@ const feats = [
     ]);
     const go = () => { root.classList.add("hero-go"); root.classList.remove("hero-wait"); };
     if (root.classList.contains("intro-on")) {
-      Promise.all([ready, new Promise((r) => setTimeout(r, 3000))]).then(() => {
+      Promise.all([ready, new Promise((r) => setTimeout(r, 2000))]).then(() => {
         root.classList.add("intro-open"); go();
         setTimeout(() => root.classList.remove("intro-on", "intro-open"), 900);
       });
