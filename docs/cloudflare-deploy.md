@@ -5,7 +5,7 @@
    - Framework preset: Astro
    - Build command: `npm run build`
    - Build output directory: `dist`
-   - Environment variables: `SITE_URL` = โดเมนจริง เช่น `https://www.example.com` (ไม่ต้องใส่ `BASE_PATH`)
+   - Environment variables: ไม่ต้องใส่ (โค้ดตั้งโดเมนเป็น `https://goldenluxcurtain.com` ไว้แล้ว และไม่ต้องใส่ `BASE_PATH`)
    - `NODE_VERSION` = `22`
 3. Custom domains > ผูกโดเมนของร้าน
 4. หลังขึ้นแล้ว
